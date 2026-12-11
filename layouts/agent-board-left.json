@@ -1,0 +1,133 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "agent-board",
+    "version": "0.1.21"
+  },
+  "type": "column",
+  "children": [
+    {
+      "id": "toolbar",
+      "type": "block",
+      "content": {
+        "mod": "agent-board-left-tabs",
+        "props": {
+          "part": "toolbar"
+        }
+      },
+      "size": {
+        "px": 38
+      },
+      "window_drag": true
+    },
+    {
+      "id": "workspace",
+      "type": "row",
+      "gap": 8,
+      "divider": {
+        "width": 1,
+        "color": "#00000000",
+        "hover": "accent"
+      },
+      "children": [
+        {
+          "id": "left-sidebar",
+          "type": "column",
+          "size": {
+            "px": 414
+          },
+          "min": 170,
+          "max": 680,
+          "gap": 8,
+          "divider": {
+            "width": 1,
+            "color": "#00000000",
+            "hover": "accent"
+          },
+          "children": [
+            {
+              "id": "tabs",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "agent-board-left-tabs"
+              }
+            },
+            {
+              "id": "agent-board",
+              "type": "block",
+              "content": {
+                "mod": "agent-board",
+                "props": {
+                  "orientation": "vertical"
+                }
+              },
+              "size": {
+                "weight": 4
+              },
+              "min": 125
+            }
+          ]
+        },
+        {
+          "id": "main",
+          "type": "block",
+          "content": {
+            "tab": "active",
+            "pane": {
+              "header": {
+                "content": {
+                  "mod": "agent-board-pane"
+                },
+                "height": 38
+              },
+              "background": "chrome",
+              "border": {
+                "width": 1,
+                "color": "border"
+              },
+              "veil": 0.8,
+              "radius": 12,
+              "gap": 8,
+              "lone": true
+            }
+          },
+          "min": 300
+        }
+      ]
+    }
+  ],
+  "title": "Agent Board · Left Tabs",
+  "background": "#28292d",
+  "padding": [
+    6,
+    6
+  ],
+  "theme": "rex-merino-dark",
+  "colors": {
+    "accent": "#3b82f6",
+    "background": "#282c34",
+    "canvas": "#28292d",
+    "chrome": "#28292d",
+    "border": "#37383d",
+    "dim": "#8b8f95",
+    "foreground": "#e8e9eb",
+    "hover": "#ffffff0d",
+    "muted": "#a9adb3",
+    "raised": "#323338",
+    "selection": "#264f78",
+    "surface": "#28292d",
+    "terminal_foreground": "#e6e7e9"
+  },
+  "gap": 8,
+  "titlebar": "none",
+  "traffic_lights": [
+    16,
+    18
+  ],
+  "preview": "layouts/agent-board-left.svg",
+  "resizable": false
+}

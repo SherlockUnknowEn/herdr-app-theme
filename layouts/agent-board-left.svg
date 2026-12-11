@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" rx="12" fill="#131619"/>
+  <g fill="#202225" stroke="#33363b">
+    <rect x="14" y="13" width="55" height="16" rx="8"/>
+    <rect x="14" y="39" width="138" height="53" rx="7"/>
+    <rect x="14" y="109" width="138" height="19" rx="5"/>
+    <rect x="14" y="133" width="138" height="29" rx="5"/>
+    <rect x="14" y="167" width="138" height="19" rx="5"/>
+    <rect x="160" y="39" width="146" height="147" rx="7"/>
+  </g>
+  <rect x="20" y="56" width="126" height="14" rx="4" fill="#263b53" stroke="#5a8acf"/>
+  <rect x="20" y="73" width="126" height="14" rx="4" fill="#191c20" stroke="#33363b"/>
+  <g font-family="sans-serif" fill="#e8e9eb" font-size="7">
+    <text x="24" y="23">Space</text><text x="22" y="50">Tabs</text>
+    <text x="27" y="66">Tab 1</text><text x="27" y="83">Tab 2</text>
+    <text x="15" y="103">Agent Board</text>
+    <text x="28" y="121">Needs you</text><text x="28" y="143">Working</text><text x="28" y="179">Done</text>
+  </g>
+  <text x="123" y="66" font-family="monospace" font-size="7" fill="#efc278">2:14</text>
+  <circle cx="22" cy="119" r="2" fill="#ef888e"/>
+  <circle cx="22" cy="141" r="2" fill="#efc278"/>
+  <circle cx="22" cy="177" r="2" fill="#7cafff"/>
+  <rect x="20" y="147" width="126" height="10" rx="3" fill="#17191c" stroke="#383b40"/>
+  <path d="M27 152h26m119-98h66m-66 9h94m-94 9h51m-51 9h73" stroke="#788089" stroke-width="2" stroke-linecap="round"/>
+</svg>

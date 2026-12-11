@@ -1,0 +1,8 @@
+{
+  "layout": "agent-board-left",
+  "frame.welcomed": "finished",
+  "workspace.panels": [
+    "files",
+    "changes"
+  ]
+}

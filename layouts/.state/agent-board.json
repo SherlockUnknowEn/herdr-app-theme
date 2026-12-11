@@ -1,0 +1,107 @@
+{
+  "nodes": {
+    "agent-board": {
+      "size": {
+        "px": 145.0
+      }
+    }
+  },
+  "theme": {
+    "light": "graphite",
+    "dark": "atom-one-dark"
+  },
+  "file": {
+    "id": "root",
+    "cloned_from": {
+      "name": "terminals",
+      "version": "0.1.21"
+    },
+    "type": "column",
+    "children": [
+      {
+        "id": "tabs",
+        "type": "block",
+        "content": {
+          "mod": "agent-board-tabs"
+        },
+        "size": {
+          "px": 38.0
+        },
+        "window_drag": true
+      },
+      {
+        "id": "agent-board",
+        "type": "block",
+        "content": {
+          "mod": "agent-board"
+        },
+        "size": {
+          "px": 210.0
+        },
+        "min": 145.0,
+        "max": 420.0
+      },
+      {
+        "id": "main",
+        "type": "block",
+        "content": {
+          "tab": "active",
+          "pane": {
+            "header": {
+              "content": {
+                "mod": "terminals-pane"
+              },
+              "height": 38.0
+            },
+            "background": "#17191c",
+            "border": {
+              "width": 1.0,
+              "color": "#24272b"
+            },
+            "focus": {
+              "width": 1.0,
+              "color": "#33363b"
+            },
+            "radius": 12.0,
+            "gap": 8.0,
+            "lone": true
+          }
+        },
+        "min": 120.0
+      }
+    ],
+    "title": "Agent Board",
+    "background": "#131619",
+    "padding": [
+      6.0,
+      6.0
+    ],
+    "theme": "graphite",
+    "colors": {
+      "accent": "#3b82f6",
+      "background": "#131619",
+      "border": "#25282c",
+      "dim": "#8b8f95",
+      "foreground": "#e8e9eb",
+      "hover": "#ffffff0d",
+      "muted": "#a9adb3",
+      "raised": "#202225",
+      "selection": "#264f78",
+      "surface": "#17191c",
+      "terminal_foreground": "#e6e7e9"
+    },
+    "font_size": 15.0,
+    "gap": 8.0,
+    "divider": {
+      "width": 1.0,
+      "color": "#00000000",
+      "hover": "accent"
+    },
+    "titlebar": "none",
+    "traffic_lights": [
+      16.0,
+      18.0
+    ],
+    "preview": "layouts/agent-board.svg"
+  }
+}

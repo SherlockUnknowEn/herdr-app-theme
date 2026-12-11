@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" rx="12" fill="#131619"/>
+  <g fill="#202225" stroke="#33363b">
+    <rect x="14" y="13" width="42" height="16" rx="8"/>
+    <rect x="62" y="13" width="104" height="16" rx="5"/>
+    <rect x="14" y="41" width="92" height="72" rx="7"/>
+    <rect x="114" y="41" width="92" height="72" rx="7"/>
+    <rect x="214" y="41" width="92" height="72" rx="7"/>
+    <rect x="14" y="121" width="292" height="65" rx="8"/>
+  </g>
+  <g font-family="sans-serif" fill="#e8e9eb" font-size="7">
+    <text x="23" y="23">Space</text><text x="72" y="23">Tab</text>
+    <text x="28" y="55">Needs you</text><text x="128" y="55">Working</text><text x="228" y="55">Done</text>
+  </g>
+  <g fill="#131619" stroke="#383b40">
+    <rect x="21" y="62" width="78" height="30" rx="5"/>
+    <rect x="121" y="62" width="78" height="30" rx="5"/>
+    <rect x="221" y="62" width="78" height="30" rx="5"/>
+  </g>
+  <circle cx="23" cy="52" r="2.2" fill="#efaa68"/>
+  <circle cx="123" cy="52" r="2.2" fill="#7cafff"/>
+  <circle cx="223" cy="52" r="2.2" fill="#8acc9d"/>
+  <text x="142" y="23" font-family="monospace" font-size="7" fill="#7cafff">2:14</text>
+  <path d="M29 74h42m-42 7h25m75-7h42m-42 7h25m75-7h42m-42 7h25m-200 61h76m-76 9h104m-104 9h51" stroke="#788089" stroke-width="2" stroke-linecap="round"/>
+</svg>
